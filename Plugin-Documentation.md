@@ -145,8 +145,8 @@ consistency with plugin visualisations and the entire application.
 
 Check out the CLIENT LIST plugin reference example:
 
-* [Client List Plugin README](../../redisinsight/ui/src/packages/clients-list-example/README.md)
-* [Client List Plugin dir](../../redisinsight/ui/src/packages/clients-list-example/)
+* [Client List Plugin README](https://github.com/RedisInsight/RedisInsight/blob/main/redisinsight/ui/src/packages/clients-list-example/README.md)
+* [Client List Plugin dir](https://github.com/RedisInsight/RedisInsight/tree/main/redisinsight/ui/src/packages/clients-list-example)
 
 #### Available parameters
 
