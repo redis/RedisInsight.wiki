@@ -23,8 +23,8 @@ The cloned repository has the following directory structure:
 Before development or build you have to install required dependencies
 
 ```bash
-$ yarn install
-$ yarn --cwd redisinsight/api/
+yarn install
+yarn --cwd redisinsight/api/
 ```
 ## Build
 
@@ -37,9 +37,10 @@ Run `yarn build:statics` or `yarn build:statics:win` for Windows
 After you have installed all dependencies you can package the app.
 Run `yarn package:prod` to package app for the local platform:
 
+#### Production
+
 ```bash
-# Production
-$ yarn package:prod
+yarn package:prod
 ```
 
 The packaged installer will become available in the folder _./release_.
@@ -53,9 +54,10 @@ There are 2 ways to develop:
 After you have installed all dependencies you can now run the app.
 Run `yarn start` to start an electron application that will watch and build for you.
 
+#### Development
+
 ```bash
-# Development
-$ yarn start
+yarn start
 ```
 
 ### Developing using web
@@ -64,9 +66,9 @@ $ yarn start
 
 Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:5000`.
 
+#### Development
 ```bash
-# Development
-$ yarn --cwd redisinsight/api/ start:dev
+yarn --cwd redisinsight/api/ start:dev
 ```
 
 While the API is running, open your browser and navigate to http://localhost:5000/api/docs. You should see the Swagger UI.
@@ -75,9 +77,9 @@ While the API is running, open your browser and navigate to http://localhost:500
 
 Run `yarn start:web` to start a local server for UI.
 
+#### Development
 ```bash
-# Development
-$ yarn start:web
+yarn start:web
 ```
 
 Web interface will be available at http://localhost:8080.
@@ -96,7 +98,7 @@ There are 2 different docker images available:
 #### Build Docker image with UI
 
 ```bash
-  docker build .
+docker build .
 ```
 
 Image exposes 5000 port
@@ -108,11 +110,11 @@ Main UI - /
 Example:
 
 ```bash
-  docker build -t redisinsight .
+docker build -t redisinsight .
 ```
 
 ```bash
-  docker run -p 5000:5000 -d --cap-add ipc_lock redisinsight
+docker run -p 5000:5000 -d --cap-add ipc_lock redisinsight
 ```
 
 Then API docs and main UI should be available on http://localhost:5000/api/docs and http://localhost:5000.
@@ -126,45 +128,51 @@ API docs - /api/docs
 Example:
 
 ```bash
-  docker build -f api.Dockerfile -t api.redisinsight .
+docker build -f api.Dockerfile -t api.redisinsight .
 ```
 
 ```bash
-  docker run -p 5000:5000 -d --cap-add ipc_lock api.redisinsight
+docker run -p 5000:5000 -d --cap-add ipc_lock api.redisinsight
 ```
 
 Then API docs and main UI should be available on http://localhost:5000/api/docs.
 
-## Tests
-
-### Running frontend tests
+## Running frontend tests
 
 #### Run UI unit tests 
 
 ```bash
-  yarn test
+yarn test
 ```
 
-### Running backend tests
+## Running backend tests
 
-#### Run backend unit tests
+### Run backend unit tests
+
+#### Plain tests
 
 ```bash
-  # Plain tests
-  yarn --cwd redisinsight/api test
+yarn --cwd redisinsight/api test
+```
   
-  # Tests with coverage
-  yarn --cwd redisinsight/api test:cov
+#### Tests with coverage
+
+```bash
+yarn --cwd redisinsight/api test:cov
 ```
 
 ### Run backend integration tests (using local server)
 
+#### Plain tests
+
 ```bash
-  # Plain tests
-  yarn --cwd redisinsight/api test:api
-  
-  # Tests with coverage
-  yarn --cwd redisinsight/api test:api:cov
+yarn --cwd redisinsight/api test:api
+```
+
+#### Tests with coverage
+
+```bash  
+yarn --cwd redisinsight/api test:api:cov
 ```
 
 > **_NOTE_**: Using `yarn test:api*` scripts you should have redis server up and running.  
@@ -177,12 +185,13 @@ If you have redis server running on a different host or port `somehost:7777` wit
 
 You should run test commands with such environment variables
 
+#### Plain tests
+
 ```bash
-  # Plain tests
-  TEST_REDIS_HOST=somehost \ 
-  TEST_REDIS_PORT=7777 \
-  TEST_REDIS_PASSWORD-somepass \
-  yarn --cwd redisinsight/api test:api
+TEST_REDIS_HOST=somehost \ 
+TEST_REDIS_PORT=7777 \
+TEST_REDIS_PASSWORD-somepass \
+yarn --cwd redisinsight/api test:api
 ```
 
 You can find all possible environment variable available in the [constants.ts](redisinsight/api/test/helpers/constants.ts) file
@@ -193,9 +202,10 @@ Here you should not care about tests and local redis database configuration
 
 We will spin up server inside docker container and run tests over it
 
+#### run this command
+
 ```bash
-  # run this this command
-  ./redisinsight/api/test/test-runs/start-test-run.sh -r oss-st-6
+./redisinsight/api/test/test-runs/start-test-run.sh -r oss-st-6
 ```
 - -r - is the Redis Test Environment name
 
@@ -212,16 +222,16 @@ We are supporting several test environments to run tests on various Redis databa
 - **re-clu**              - _Redis Enterprise with Cluster inside_
 
 
-### Running E2E tests
+## Running E2E tests
 
 Install E2E tests deps
 
 ```bash
-  yarn --cwd tests/e2e 
+yarn --cwd tests/e2e 
 ```
 
 Run E2E tests
 
 ```bash
-  yarn --cwd tests/e2e test:chrome
+yarn --cwd tests/e2e test:chrome
 ```
