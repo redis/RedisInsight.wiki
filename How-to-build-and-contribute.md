@@ -3,7 +3,7 @@ If you wish to build from source or contribute follow the steps bellow.
 ## Prerequisites
 
 Make sure you have installed the following packages:
-* [Node](https://nodejs.org/en/download/) >=`14.x` and <`16`
+* [Node](https://nodejs.org/en/download/) >`16`
 * [yarn](https://www.npmjs.com/package/yarn) >=`1.21.3`
 
 
