@@ -1,11 +1,25 @@
-If you wish to build from source or contribute follow the steps bellow. 
+If you wish to build from source or contribute follow the steps below. 
 
 ## Prerequisites
 
 Make sure you have installed the following packages:
-* [Node](https://nodejs.org/en/download/) >`16`
+* [Node](https://nodejs.org/en/download/) >`18`
 * [yarn](https://www.npmjs.com/package/yarn) >=`1.21.3`
+* node-sass requires Python installed (one of the following versions v. 3.7, 3.8, 3.9, 3.10)
 
+## Steps to build RedisInsight
+
+1. Switch to the required branch via the command `git checkout <branch name>` or select the remote/local branch in IDE
+1. Pull all new changes from the required branch via the `git pull` command
+1. Open the root folder (\RedisInsight) and run the `yarn` (`yarn install`) to install all frontend dependencies
+1. Open the backend folder (\RedisInsight\redisinsight\api) and install all backend dependencies using `yarn` (`yarn install`)
+1. Switch to the root folder (\RedisInsight) and build execute `yarn package:stage` (yarn package:prod, yarn package:dev - depending on the needed environment)
+After building the application go to the release folder (\RedisInsight\release) and use the build
+
+## Clone the repository
+
+1. Switch to the required branch via the command `git checkout <branch name>` or select the remote/local branch in IDE
+1. Pull all new changes from the required branch via the `git pull` command
 
 ## Directory Structure
 
@@ -15,12 +29,12 @@ The cloned repository has the following directory structure:
 - `docs` - Contains the documentation
 - `scripts` - Build scripts and other build-related files
 - `configs` - Webpack configuration files and other build-related files
-- `tests` - Contains the e2e
+- `tests` - Contains e2e tests
 
 
 ## Installation
 
-Before development or build you have to install required dependencies
+Before development or building, install the following required dependencies
 
 ```bash
 yarn install
@@ -30,7 +44,7 @@ yarn --cwd redisinsight/api/
 
 ### Packaging the desktop app
 
-#### Building statics for enablement area and default plugins
+#### Building statics for the enablement area and default plugins
 
 Run `yarn build:statics` or `yarn build:statics:win` for Windows
 
@@ -49,7 +63,7 @@ The packaged installer will become available in the folder _./release_.
 
 There are 2 ways to develop:
 
-### Developing using electron app
+### Developing using the Electron app
 
 After you have installed all dependencies you can now run the app.
 Run `yarn start` to start an electron application that will watch and build for you.
@@ -62,16 +76,16 @@ yarn start
 
 ### Developing using web
 
-#### Running backend part of the app
+#### Running the RedisInsight backend part
 
-Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:5000`.
+Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:5530`.
 
 #### Development
 ```bash
 yarn --cwd redisinsight/api/ start:dev
 ```
 
-While the API is running, open your browser and navigate to http://localhost:5000/api/docs. You should see the Swagger UI.
+While the API is running, open your browser and navigate to http://localhost:5530/api/docs. You should see the Swagger UI.
 
 #### Running frontend part of the app
 
@@ -85,57 +99,6 @@ yarn start:web
 Web interface will be available at http://localhost:8080.
 
 Now servers will watch for changes and automatically build for you.
-
-### Create docker image
-
->To be used for development purposes only
-
-There are 2 different docker images available:
-
-- Image with API and UI
-- Image with API only
-
-#### Build Docker image with UI
-
-```bash
-docker build .
-```
-
-Image exposes 5000 port
-
-API docs - /api/docs
-
-Main UI - /
-
-Example:
-
-```bash
-docker build -t redisinsight .
-```
-
-```bash
-docker run -p 5000:5000 -d --cap-add ipc_lock redisinsight
-```
-
-Then API docs and main UI should be available on http://localhost:5000/api/docs and http://localhost:5000.
-
-#### Build Docker with API only
-
-Image exposes 5000 port
-
-API docs - /api/docs
-
-Example:
-
-```bash
-docker build -f api.Dockerfile -t api.redisinsight .
-```
-
-```bash
-docker run -p 5000:5000 -d --cap-add ipc_lock api.redisinsight
-```
-
-Then API docs and main UI should be available on http://localhost:5000/api/docs.
 
 ## Running frontend tests
 
