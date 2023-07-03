@@ -7,12 +7,6 @@ Make sure you have installed the following packages:
 * [yarn](https://www.npmjs.com/package/yarn) >=`1.21.3`
 * [node-sass](https://www.npmjs.com/package/node-sass) requires [Python](https://www.python.org/downloads/) >= `3.7`
 
-
-## Clone the repository
-
-1. Switch to the required branch via the command `git checkout <branch name>` or select the remote/local branch in IDE
-1. Pull all new changes from the required branch via the `git pull` command
-
 ## Directory Structure
 
 The cloned repository has the following directory structure: 
