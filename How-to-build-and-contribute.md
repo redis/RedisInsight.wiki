@@ -5,7 +5,7 @@ If you wish to build from source or contribute follow the steps below.
 Make sure you have installed the following packages:
 * [Node](https://nodejs.org/en/download/) >`18`
 * [yarn](https://www.npmjs.com/package/yarn) >=`1.21.3`
-* node-sass requires Python installed (one of the following versions v. 3.7, 3.8, 3.9, 3.10)
+* [node-sass](https://www.npmjs.com/package/node-sass) requires [Python](https://www.python.org/downloads/) installed (one of the following versions v. 3.7, 3.8, 3.9, 3.10)
 
 ## Steps to build RedisInsight
 
