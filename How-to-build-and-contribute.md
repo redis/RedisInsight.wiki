@@ -23,8 +23,7 @@ The cloned repository has the following directory structure:
 Before development or building, install the following required dependencies
 
 ```bash
-yarn install
-yarn --cwd redisinsight/api/
+yarn install && yarn --cwd redisinsight/api/
 ```
 ## Build
 
