@@ -7,14 +7,6 @@ Make sure you have installed the following packages:
 * [yarn](https://www.npmjs.com/package/yarn) >=`1.21.3`
 * [node-sass](https://www.npmjs.com/package/node-sass) requires [Python](https://www.python.org/downloads/) >= `3.7`
 
-## Steps to build RedisInsight
-
-1. Switch to the required branch via the command `git checkout <branch name>` or select the remote/local branch in IDE
-1. Pull all new changes from the required branch via the `git pull` command
-1. Open the root folder (\RedisInsight) and run the `yarn` (`yarn install`) to install all frontend dependencies
-1. Open the backend folder (\RedisInsight\redisinsight\api) and install all backend dependencies using `yarn` (`yarn install`)
-1. Switch to the root folder (\RedisInsight) and build execute `yarn package:stage` (yarn package:prod, yarn package:dev - depending on the needed environment)
-After building the application go to the release folder (\RedisInsight\release) and use the build
 
 ## Clone the repository
 
