@@ -18,7 +18,7 @@ Run the following command to launch RedisInsight in debug mode to get detailed l
 
 3. Linux OS:
 
-`DEBUG=* redisinsight`
+`DEBUG=ioredis redisinsight`
 
 ### II. Investigate logs
 
