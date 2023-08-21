@@ -2,11 +2,11 @@ If you have any issues occurring in RedisInsight, you can follow the steps below
 
 ## Connection issues
 
-If you experience connection errors, try these steps.
+If you experience connection issues, try these steps.
 
 ### I. Launch RedisInsight in debug mode
 
-Run the following command to launch RedisInsight in debug mode to get detailed logs:
+Run the following command to launch RedisInsight in debug mode to investigate connection issues:
 
 1. Windows OS:
 
@@ -25,3 +25,46 @@ Run the following command to launch RedisInsight in debug mode to get detailed l
 Open logs to investigate errors. Usually, they are located here:
 
 `users/local_user/.redisinsight-v2`
+
+## Other issues
+### I. To debug issues, other than connectivity ones:
+
+1. Windows OS:
+
+`cmd /C “set DEBUG=* && .\RedisInsight-v2.exe”`
+
+2. MacOS (from the `/Applications` folder):
+
+`DEBUG=* open RedisInsight-v2.app`
+
+3. Linux OS:
+
+`DEBUG=* redisinsight`
+
+### II. Get detailed RedisInsight logs
+
+1. Windows OS:
+
+`cmd /C “LOG_LEVEL=debug LOGGER_OMIT_DATA=false && .\RedisInsight-v2.exe”`
+
+2. MacOS (from the `/Applications` folder):
+
+`LOG_LEVEL=debug LOGGER_OMIT_DATA=false open RedisInsight-v2.app`
+
+3. Linux OS:
+
+`LOG_LEVEL=debug LOGGER_OMIT_DATA=false redisinsight`
+
+### III. To log everything
+
+1. Windows OS:
+
+`cmd /C “LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* && .\RedisInsight-v2.exe”`
+
+2. MacOS (from the `/Applications` folder):
+
+`LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* open RedisInsight-v2.app`
+
+3. Linux OS:
+
+`LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* redisinsight`
