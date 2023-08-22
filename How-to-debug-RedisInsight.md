@@ -70,4 +70,4 @@ Open logs to investigate errors. Usually, they are located here:
 `LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* redisinsight`
 
 
-**NOTE:** if you use `LOGGER_OMIT_DATA=false` or `DEBUG=`, logs may contain sensitive data.
+**NOTE:** if you use `LOGGER_OMIT_DATA=false` or `DEBUG=*`, logs may contain sensitive data.
