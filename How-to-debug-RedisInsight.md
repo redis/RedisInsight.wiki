@@ -55,6 +55,8 @@ Open logs to investigate errors. Usually, they are located here:
 
 `LOG_LEVEL=debug LOGGER_OMIT_DATA=false redisinsight`
 
+**NOTE:** if you use `LOGGER_OMIT_DATA=false`, logs may contain sensitive data.
+
 ### III. To log everything
 
 1. Windows OS:
