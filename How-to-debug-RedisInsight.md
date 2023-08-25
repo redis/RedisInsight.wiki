@@ -45,7 +45,7 @@ Open logs to investigate errors. Usually, they are located here:
 
 1. Windows OS:
 
-`cmd /C “LOG_LEVEL=debug LOGGER_OMIT_DATA=false && .\RedisInsight-v2.exe”`
+`cmd /C “set STDOUT_LOGGER=true && set LOG_LEVEL=debug && set LOGGER_OMIT_DATA=false && .\RedisInsight-v2.exe”`
 
 2. MacOS (from the `/Applications` folder):
 
@@ -61,7 +61,7 @@ Open logs to investigate errors. Usually, they are located here:
 
 1. Windows OS:
 
-`cmd /C “LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* && .\RedisInsight-v2.exe”`
+`cmd /C “set STDOUT_LOGGER=true && set LOG_LEVEL=debug && set LOGGER_OMIT_DATA=false && set DEBUG=* && .\RedisInsight-v2.exe”`
 
 2. MacOS (from the `/Applications` folder):
 
