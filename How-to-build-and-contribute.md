@@ -138,7 +138,7 @@ You should run test commands with such environment variables
 ```bash
 TEST_REDIS_HOST=somehost \ 
 TEST_REDIS_PORT=7777 \
-TEST_REDIS_PASSWORD-somepass \
+TEST_REDIS_PASSWORD=somepass \
 yarn --cwd redisinsight/api test:api
 ```
 
