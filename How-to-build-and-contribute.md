@@ -63,7 +63,7 @@ yarn start
 
 #### Running the RedisInsight backend part
 
-Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:5530`.
+Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:5000`.
 
 #### Development
 ```bash
