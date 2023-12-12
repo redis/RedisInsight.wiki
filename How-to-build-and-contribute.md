@@ -70,7 +70,7 @@ Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:
 yarn --cwd redisinsight/api/ start:dev
 ```
 
-While the API is running, open your browser and navigate to http://localhost:5530/api/docs. You should see the Swagger UI.
+While the API is running, open your browser and navigate to http://localhost:5000/api/docs. You should see the Swagger UI.
 
 #### Running frontend part of the app
 
