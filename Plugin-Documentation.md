@@ -1,12 +1,12 @@
 ## Introduction
 
-Redis can hold a range of different data types. Visualizing these in a format that’s convenient to you for validation and debugging is paramount. You can now easily extend the core functionality of RedisInsight independently by building your own custom visualization plugin. 
+Redis can hold a range of different data types. Visualizing these in a format that’s convenient to you for validation and debugging is paramount. You can now easily extend the core functionality of Redis Insight independently by building your own custom visualization plugin. 
 
 Data visualization provided by the plugin is rendered within the Workbench results area and is based on the executed command, ie. a certain Redis command can generate its own custom data visualization.
 
-We have included the following [plugin package example](https://github.com/RedisInsight/RedisInsight/tree/main/redisinsight/ui/src/packages/clients-list-example) for your reference: running the CLIENT LIST command presents the output in a tabular format for easier reading. 
+We have included the following [plugin package example](https://github.com/Redis-Insight/Redis-Insight/tree/main/redisinsight/ui/src/packages/clients-list-example) for your reference: running the CLIENT LIST command presents the output in a tabular format for easier reading. 
 
-## How to run a plugin within RedisInsight
+## How to run a plugin within Redis Insight
 
 **Note**: While adding new plugins for Workbench, use files only from trusted 
 authors to avoid automatic execution of malicious code.
@@ -17,12 +17,12 @@ authors to avoid automatic execution of malicious code.
    * For Windows: `C:/Users/{Username}/.redisinsight-v2/plugins`
    * For Linux: `<usersHomeDir>/.redisinsight-v2/plugins`
 3. Add the plugin package to the `plugins` folder
-4. Navigate to Workbench within RedisInsight and execute the Redis command relevant for the plugin visualization
+4. Navigate to Workbench within Redis Insight and execute the Redis command relevant for the plugin visualization
 5. Select the visualization type for the displayed results (if this visualization has not been set by default)
 
 If you have added or modified a plugin mid session, you might need to reload the entire Workbench window to see any changes.
 
-## How to develop a RedisInsight plugin
+## How to develop a Redis Insight plugin
 
 ### How it works
 
@@ -138,15 +138,15 @@ const renderVisualization = (props: Props) => {
 export default { renderVisualization }
 ```
 
-Each plugin iframe has basic styles of RedisInsight application, including fonts and color schemes.
+Each plugin iframe has basic styles of Redis Insight application, including fonts and color schemes.
 
 It is recommended to use the React & [Elastic UI library](https://elastic.github.io/eui/#/) for 
 consistency with plugin visualisations and the entire application.
 
 Check out the CLIENT LIST plugin reference example:
 
-* [Client List Plugin README](https://github.com/RedisInsight/RedisInsight/blob/main/redisinsight/ui/src/packages/clients-list-example/README.md)
-* [Client List Plugin dir](https://github.com/RedisInsight/RedisInsight/tree/main/redisinsight/ui/src/packages/clients-list-example)
+* [Client List Plugin README](https://github.com/Redis-Insight/Redis-Insight/blob/main/redisinsight/ui/src/packages/clients-list-example/README.md)
+* [Client List Plugin dir](https://github.com/Redis-Insight/Redis-Insight/tree/main/redisinsight/ui/src/packages/clients-list-example)
 
 #### Available parameters
 
@@ -204,7 +204,7 @@ export default { renderVisualization }
 
 ## Plugin communication
 
-Use the [redisinsight-plugin-sdk](https://www.npmjs.com/package/redisinsight-plugin-sdk), which is a third party library, 
+Use the [redis-insight-plugin-sdk](https://www.npmjs.com/package/redisinsight-plugin-sdk), which is a third party library, 
 to communicate with the main app.
 
 Find the list and
