@@ -10,11 +10,11 @@ Run the following command to launch RedisInsight in debug mode to investigate co
 
 1. Windows OS:
 
-`cmd /C “set DEBUG=ioredis* && .\RedisInsight-v2.exe”`
+`cmd /C “set DEBUG=ioredis* && .\RedisInsight.exe”`
 
 2. MacOS (from the `/Applications` folder):
 
-`DEBUG=ioredis* open RedisInsight-v2.app`
+`DEBUG=ioredis* open RedisInsight.app`
 
 3. Linux OS:
 
@@ -24,18 +24,18 @@ Run the following command to launch RedisInsight in debug mode to investigate co
 
 Open logs to investigate errors. Usually, they are located here:
 
-`users/local_user/.redisinsight-v2`
+`users/local_user/.redisinsight`
 
 ## Other issues
 ### I. To debug issues, other than connectivity ones:
 
 1. Windows OS:
 
-`cmd /C “set DEBUG=* && .\RedisInsight-v2.exe”`
+`cmd /C “set DEBUG=* && .\RedisInsight.exe”`
 
 2. MacOS (from the `/Applications` folder):
 
-`DEBUG=* open RedisInsight-v2.app`
+`DEBUG=* open RedisInsight.app`
 
 3. Linux OS:
 
@@ -45,11 +45,11 @@ Open logs to investigate errors. Usually, they are located here:
 
 1. Windows OS:
 
-`cmd /C “set STDOUT_LOGGER=true && set LOG_LEVEL=debug && set LOGGER_OMIT_DATA=false && .\RedisInsight-v2.exe”`
+`cmd /C “set STDOUT_LOGGER=true && set LOG_LEVEL=debug && set LOGGER_OMIT_DATA=false && .\RedisInsight.exe”`
 
 2. MacOS (from the `/Applications` folder):
 
-`LOG_LEVEL=debug LOGGER_OMIT_DATA=false open RedisInsight-v2.app`
+`LOG_LEVEL=debug LOGGER_OMIT_DATA=false open RedisInsight.app`
 
 3. Linux OS:
 
@@ -61,11 +61,11 @@ Open logs to investigate errors. Usually, they are located here:
 
 1. Windows OS:
 
-`cmd /C “set STDOUT_LOGGER=true && set LOG_LEVEL=debug && set LOGGER_OMIT_DATA=false && set DEBUG=* && .\RedisInsight-v2.exe”`
+`cmd /C “set STDOUT_LOGGER=true && set LOG_LEVEL=debug && set LOGGER_OMIT_DATA=false && set DEBUG=* && .\RedisInsight.exe”`
 
 2. MacOS (from the `/Applications` folder):
 
-`LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* open RedisInsight-v2.app`
+`LOG_LEVEL=debug LOGGER_OMIT_DATA=false DEBUG=* open RedisInsight.app`
 
 3. Linux OS:
 
