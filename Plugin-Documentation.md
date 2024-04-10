@@ -4,7 +4,7 @@ Redis can hold a range of different data types. Visualizing these in a format th
 
 Data visualization provided by the plugin is rendered within the Workbench results area and is based on the executed command, ie. a certain Redis command can generate its own custom data visualization.
 
-We have included the following [plugin package example](https://github.com/Redis-Insight/Redis-Insight/tree/main/redisinsight/ui/src/packages/clients-list-example) for your reference: running the CLIENT LIST command presents the output in a tabular format for easier reading. 
+We have included the following [plugin package example](https://github.com/RedisInsight/RedisInsight/tree/main/redisinsight/ui/src/packages/clients-list-example) for your reference: running the CLIENT LIST command presents the output in a tabular format for easier reading. 
 
 ## How to run a plugin within Redis Insight
 
@@ -145,8 +145,8 @@ consistency with plugin visualisations and the entire application.
 
 Check out the CLIENT LIST plugin reference example:
 
-* [Client List Plugin README](https://github.com/Redis-Insight/Redis-Insight/blob/main/redisinsight/ui/src/packages/clients-list-example/README.md)
-* [Client List Plugin dir](https://github.com/Redis-Insight/Redis-Insight/tree/main/redisinsight/ui/src/packages/clients-list-example)
+* [Client List Plugin README](https://github.com/RedisInsight/RedisInsight/blob/main/redisinsight/ui/src/packages/clients-list-example/README.md)
+* [Client List Plugin dir](https://github.com/RedisInsight/RedisInsight/tree/main/redisinsight/ui/src/packages/clients-list-example)
 
 #### Available parameters
 
@@ -204,7 +204,7 @@ export default { renderVisualization }
 
 ## Plugin communication
 
-Use the [redis-insight-plugin-sdk](https://www.npmjs.com/package/redisinsight-plugin-sdk), which is a third party library, 
+Use the [redisinsight-plugin-sdk](https://www.npmjs.com/package/redisinsight-plugin-sdk), which is a third party library, 
 to communicate with the main app.
 
 Find the list and
