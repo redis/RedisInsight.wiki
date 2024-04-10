@@ -13,9 +13,9 @@ authors to avoid automatic execution of malicious code.
 
 1. Download the plugin package folder from a trusted source
 2. Open the `plugins` folder located at the following path
-   * For MacOs: `<usersHomeDir>/.redisinsight-v2/plugins`
-   * For Windows: `C:/Users/{Username}/.redisinsight-v2/plugins`
-   * For Linux: `<usersHomeDir>/.redisinsight-v2/plugins`
+   * For MacOs: `<usersHomeDir>/.redisinsight/plugins`
+   * For Windows: `C:/Users/{Username}/.redisinsight/plugins`
+   * For Linux: `<usersHomeDir>/.redisinsight/plugins`
 3. Add the plugin package to the `plugins` folder
 4. Navigate to Workbench within Redis Insight and execute the Redis command relevant for the plugin visualization
 5. Select the visualization type for the displayed results (if this visualization has not been set by default)
