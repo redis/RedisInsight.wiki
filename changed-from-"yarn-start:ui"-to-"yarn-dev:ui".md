@@ -73,11 +73,11 @@ While the API is running, open your browser and navigate to http://localhost:554
 
 #### Running frontend part of the app
 
-Run `yarn start:ui` to start a local server for UI.
+Run `yarn dev:ui` to start a local server for UI.
 
 #### Development
 ```bash
-yarn start:ui
+yarn dev:ui
 ```
 
 Web interface will be available at http://localhost:8080.
