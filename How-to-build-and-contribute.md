@@ -51,7 +51,7 @@ The packaged installer will become available in the folder _./release_.
 
 Run `yarn --cwd redisinsight/api/ start:dev` to start a local API at `localhost:5540`.
 
-#### Development Frontend
+#### Development Backend
 ```bash
 yarn --cwd redisinsight/api/ start:dev
 ```
@@ -62,7 +62,7 @@ While the API is running, open your browser and navigate to http://localhost:554
 
 Run `yarn dev:ui` to start a local server for UI.
 
-#### Development Backend
+#### Development Frontend
 ```bash
 yarn dev:ui
 ```
