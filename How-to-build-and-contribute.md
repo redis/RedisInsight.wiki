@@ -45,19 +45,6 @@ The packaged installer will become available in the folder _./release_.
 
 ## Development
 
-There are 2 ways to develop:
-
-### Developing using the Electron app
-
-After you have installed all dependencies you can now run the app.
-Run `yarn start` to start an electron application that will watch and build for you.
-
-#### Development
-
-```bash
-yarn start
-```
-
 ### Developing using web
 
 #### Running the RedisInsight backend part
