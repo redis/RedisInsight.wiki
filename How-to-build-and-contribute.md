@@ -132,7 +132,7 @@ You can find all possible environment variable available in the [constants.ts](r
 
 ### Run backend integration tests (using docker)
 
-Please check [this documentation](redisinsight/api/test/README.md) as well.
+Please check [this documentation](https://github.com/RedisInsight/RedisInsight/blob/main/redisinsight/api/test/README.md) as well.
 
 Here you should not care about tests and local redis database configuration
 
