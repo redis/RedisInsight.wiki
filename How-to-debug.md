@@ -24,7 +24,7 @@ Run the following command to launch Redis Insight in debug mode to investigate c
 
 Open logs to investigate errors. Usually, they are located here:
 
-`users/local_user/.redis insight`
+`users/local_user/.redis-insight`
 
 ## Other issues
 ### I. To debug issues, other than connectivity ones:
