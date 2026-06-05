@@ -45,6 +45,13 @@ The packaged installer will become available in the folder _./release_.
 
 ## Development
 
+### Developing desktop app
+
+#### Running the RedisInsight desktop app (runs all: API + UI + Electron)
+```bash
+yarn dev:desktop
+```
+
 ### Developing using web
 
 #### Running the RedisInsight backend part
